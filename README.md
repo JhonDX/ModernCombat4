@@ -17,6 +17,10 @@ Versão leve (low) do **Modern Combat 4 Revived**, um projeto de fã para Androi
 - Ajuste de brilho do cenário e limite de FPS
 - Salvar e carregar o HUD (posição dos botões), com cópia na pasta Download
 
+## Download
+
+Baixe o APK na página de **[Releases](https://github.com/JhonDX/ModernCombat4/releases/latest)**. Escolha só uma das versões abaixo.
+
 ## Versões
 
 | Versão | Diferença |
